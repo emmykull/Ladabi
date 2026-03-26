@@ -1,0 +1,46 @@
+body{
+	font-family: Arial;
+    background: #f4f4f4;
+    margin: 0;
+}
+nav{
+	background: black;
+	padding: 15px;
+	text-align: center;
+}
+
+nav a{
+	color: white;
+    text-decoration: none;
+    margin-right: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: orange;
+}
+
+header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 36px;
+}
+
+.products{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.product{
+    background: white;
+    padding: 15px;
+    border: 1px solid gray;
+    width: 200px;
+}
